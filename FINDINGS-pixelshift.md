@@ -18,7 +18,7 @@ with that firmware plus on-camera testing.
 - Tool: `fwtool.py` (`a7iv` branch) unpacked both official updates.
 - Compared: `.../nflasha15/lib/appFw.so` (main application) from
   - A7 IV (ILCE-7M4) firmware 6.02
-  - A7R V (ILCE-7RM5), the newer same-generation body that ships pixel shift
+    - A7R V (ILCE-7RM5) firmware Ver. 4.00 (released 2025-11-26), the newer same-generation body that ships pixel shift, the newer same-generation body that ships pixel shift
 - Technique: `strings` inventory + diff; the capture routine located in the (stripped)
   A7R V binary by finding the ADRP/ADD reference to its own log string
   `...::pixel_shift_multi_shoot_capture_start_common_proc` (string VA `0x4b567d8`,
